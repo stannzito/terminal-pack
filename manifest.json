@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "version": 1,
+    "file": "https://stannzito.github.io/terminal-pack/pack-0001.zip",
+    "sha256": "e124ae6d5eb6ea0d9146d1fe5766d460667b884949a928c15d9527291bdaeafa",
+    "signature": "1XkuiIAqtMBzx7twgAQ3r7ZC5SbFbNSYr/yUPuc7gHQ64YeCRhl10ajigMykpp/H3YwilRQYX8VqsucZ0SxvBQ==",
+    "notes": "pacote de prova"
+  }
+}
