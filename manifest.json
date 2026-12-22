@@ -1,9 +1,13 @@
 {
   "pack": {
-    "version": 2,
-    "file": "pack-0002.zip",
-    "sha256": "db379ed0c36d6aa248e4d114c1cae809e0a57cf531f0f8b1f47240853c13555a",
-    "signature": "cyJsZiuMQE3ZfWmsoZMbNRmOCGQCCBw4B0IBhqwy+6DyW6RM5/rA5xTVZmppjMcD+iWhkszy2ZeSCEP0h6mbBQ==",
-    "notes": "pacote de teste"
+    "version": 3,
+    "file": "https://stannzito.github.io/terminal-pack/pack-0003.zip",
+    "sha256": "813827131757c71020eaee61f01fc6b617cae63883231486b30ba74d6f6955b4",
+    "signature": "BVW6SfppIeQT+/EFS38d7mKOlgTDQuJwTabDTiivKzcXThHL83O9K8jvhAPPkWmBTK8uYIUPUvYsy1idcfo7CQ==",
+    "notes": [
+      "Atualização obrigatória, sem recusar",
+      "Barra de progresso verde",
+      "Estado IDLE · TEST"
+    ]
   }
 }
