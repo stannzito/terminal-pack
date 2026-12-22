@@ -1,0 +1,76 @@
+# Colocar em .github/workflows/notify.yml no repositório terminal-pack.
+# Quando manifest.json muda (atualização lançada), avisa os aparelhos
+# pelo FCM. A mensagem é só de dados: quem decide é o manifesto.
+name: notify-update
+
+on:
+  push:
+    paths:
+      - manifest.json
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler a versão do manifesto
+        id: manifest
+        run: |
+          python3 - <<'PY'
+          import json, os
+          with open("manifest.json", encoding="utf-8") as f:
+              m = json.load(f)
+          pack = (m.get("pack") or {}).get("version", "")
+          apk = (m.get("apk") or {}).get("versionCode", "")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"pack={pack}\n")
+              out.write(f"apk={apk}\n")
+          print(f"pack={pack} apk={apk}")
+          PY
+
+      - name: Enviar push FCM para o tópico
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          PACK_VERSION: ${{ steps.manifest.outputs.pack }}
+          APK_VERSION: ${{ steps.manifest.outputs.apk }}
+        run: |
+          pip install --quiet google-auth requests
+          python3 - <<'PY'
+          import json, os, sys
+          import requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+
+          raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT", "")
+          if not raw.strip():
+              sys.exit("Segredo FIREBASE_SERVICE_ACCOUNT vazio ou ausente.")
+          info = json.loads(raw)
+          project = info["project_id"]
+          creds = service_account.Credentials.from_service_account_info(
+              info,
+              scopes=["https://www.googleapis.com/auth/firebase.messaging"],
+          )
+          creds.refresh(Request())
+
+          message = {
+              "message": {
+                  "topic": "terminal-pack-updates",
+                  "data": {
+                      "type": "update",
+                      "pack": os.environ.get("PACK_VERSION", ""),
+                      "apk": os.environ.get("APK_VERSION", ""),
+                  },
+                  "android": {"priority": "high"},
+              }
+          }
+          r = requests.post(
+              f"https://fcm.googleapis.com/v1/projects/{project}/messages:send",
+              headers={"Authorization": f"Bearer {creds.token}"},
+              json=message,
+              timeout=30,
+          )
+          print(r.status_code, r.text)
+          r.raise_for_status()
+          PY
