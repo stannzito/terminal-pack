@@ -9,5 +9,15 @@
       "Barra de progresso verde",
       "Estado IDLE · TEST"
     ]
+  },
+  "apk": {
+    "versionCode": 3,
+    "versionName": "1.1.1",
+    "file": "https://stannzito.github.io/terminal-pack/app-1.1.1.apk",
+    "sha256": "96ffdf7dd665a7b8faa5f5dcecaea81b1ff04d58b58a7517e8ef098b81e9fbd6",
+    "notes": [
+      "Barra de progresso da MAIN volta ao repouso ao encerrar o lote",
+      "Notificação quando uma atualização é lançada"
+    ]
   }
 }
