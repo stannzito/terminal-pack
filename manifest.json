@@ -1,23 +1,13 @@
 {
   "pack": {
-    "version": 3,
-    "file": "https://stannzito.github.io/terminal-pack/pack-0003.zip",
-    "sha256": "813827131757c71020eaee61f01fc6b617cae63883231486b30ba74d6f6955b4",
-    "signature": "BVW6SfppIeQT+/EFS38d7mKOlgTDQuJwTabDTiivKzcXThHL83O9K8jvhAPPkWmBTK8uYIUPUvYsy1idcfo7CQ==",
+    "version": 4,
+    "file": "https://stannzito.github.io/terminal-pack/pack-0004.zip",
+    "sha256": "07ef3ed0ecf3abc22987bfacc8fd7db336dd72d1a28a55d66325a1173efce98e",
+    "signature": "6itJEyeYofKgkCPUpxHtWbU/JGB1u06bZ9t4ah8qF7+s9xujA+VZgx78eRoIcQ6AGFqoh4PJTU5oY8aab9RzAg==",
     "notes": [
-      "Atualização obrigatória, sem recusar",
-      "Barra de progresso verde",
-      "Estado IDLE · TEST"
-    ]
-  },
-  "apk": {
-    "versionCode": 3,
-    "versionName": "1.1.1",
-    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.1.apk",
-    "sha256": "96ffdf7dd665a7b8faa5f5dcecaea81b1ff04d58b58a7517e8ef098b81e9fbd6",
-    "notes": [
-      "Barra de progresso da MAIN volta ao repouso ao encerrar o lote",
-      "Notificação quando uma atualização é lançada"
+      "Estado de volta ao repouso",
+      "Prova da notificação",
+      "uma vontade estranha de smt"
     ]
   }
 }
