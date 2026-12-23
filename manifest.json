@@ -1,24 +1,12 @@
 {
   "pack": {
-    "version": 4,
-    "file": "https://stannzito.github.io/terminal-pack/pack-0004.zip",
-    "sha256": "07ef3ed0ecf3abc22987bfacc8fd7db336dd72d1a28a55d66325a1173efce98e",
-    "signature": "6itJEyeYofKgkCPUpxHtWbU/JGB1u06bZ9t4ah8qF7+s9xujA+VZgx78eRoIcQ6AGFqoh4PJTU5oY8aab9RzAg==",
+    "version": 5,
+    "file": "https://stannzito.github.io/terminal-pack/pack-0005.zip",
+    "sha256": "13f33a5d52e176783274ce4110335e0409de9fc3488c9d63d419976d1fa029f4",
+    "signature": "uQEpXrHnpXS+M5mslkykyZbapl7lsRdC/xuopDZ9j5XM/yKLQJGoChuU27AdqOcGRwXZFCCq6cieptWWV3keCA==",
     "notes": [
-      "Estado de volta ao repouso",
-      "Prova da notificação",
-      "uma vontade estranha de smt"
-    ]
-  },
-  "apk": {
-    "versionCode": 5,
-    "versionName": "1.1.3",
-    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.3.apk",
-    "sha256": "eb84257ed35c3a9f87c3a9310873387921bdc60c35f92b2ea63943d01a0f27e6",
-    "notes": [
-      "Atualização detectada ao voltar ao aplicativo",
-      "Pop-up de atualização em qualquer tela",
-      "Motivo de falha de checagem registrado no log"
+      "Atualização zero",
+      "Prova de detecção"
     ]
   }
 }
