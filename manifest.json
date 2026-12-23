@@ -1,12 +1,1 @@
-{
-  "pack": {
-    "version": 6,
-    "file": "https://stannzito.github.io/terminal-pack/pack-0006.zip",
-    "sha256": "6e75265fda72a8c80e813fb44f0ccdf0e9c4dd77fa569401fe6d70af9771b459",
-    "signature": "+2KEQSXfm0SESbSTMnG2IxKNIfftpCJjiffSPMqQhkICRkNsn3StNDyIx46znqViAyDCUwg+W6Ft3TCMaCy4Ag==",
-    "notes": [
-      "Atualização zero",
-      "Prova do apito fechado"
-    ]
-  }
-}
+{"apk":{"file":"https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.5.apk","notes":["Ajustes internos do terminal"],"sha256":"82e4effd0546bab25c764d3a8087a9ee1dbd19c5f5906ce6468ae15366ea4c00","versionCode":7,"versionName":"1.1.5"},"pack":{"file":"https://stannzito.github.io/terminal-pack/pack-0006.zip","notes":["Atualização zero","Prova do apito fechado"],"sha256":"6e75265fda72a8c80e813fb44f0ccdf0e9c4dd77fa569401fe6d70af9771b459","signature":"+2KEQSXfm0SESbSTMnG2IxKNIfftpCJjiffSPMqQhkICRkNsn3StNDyIx46znqViAyDCUwg+W6Ft3TCMaCy4Ag==","version":6}}
