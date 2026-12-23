@@ -10,6 +10,15 @@ on:
     paths:
       - manifest.json
   workflow_dispatch:
+    inputs:
+      titulo:
+        description: "Título da notificação (opcional; padrão: Imaging Machine)"
+        required: false
+        type: string
+      texto:
+        description: "Texto da notificação personalizada (opcional)"
+        required: false
+        type: string
 
 jobs:
   notify:
@@ -37,6 +46,9 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           PACK_VERSION: ${{ steps.manifest.outputs.pack }}
           APK_VERSION: ${{ steps.manifest.outputs.apk }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TITULO: ${{ inputs.titulo }}
+          INPUT_TEXTO: ${{ inputs.texto }}
         run: |
           pip install --quiet google-auth requests
           python3 - <<'PY'
@@ -56,16 +68,31 @@ jobs:
           )
           creds.refresh(Request())
 
+          custom_text = ""
+          if os.environ.get("EVENT_NAME") == "workflow_dispatch":
+              custom_text = os.environ.get("INPUT_TEXTO", "").strip()
+          if custom_text:
+              title = os.environ.get("INPUT_TITULO", "").strip() \
+                  or "Imaging Machine"
+              body = custom_text
+              data_type = "message"
+              tag = "message"
+          else:
+              title = "Atualização disponível"
+              body = ("Há uma atualização esperando "
+                      "autorização no terminal.")
+              data_type = "update"
+              tag = "update"
+
           message = {
               "message": {
                   "topic": "terminal-pack-updates",
                   "notification": {
-                      "title": "Atualização disponível",
-                      "body": "Há uma atualização esperando "
-                              "autorização no terminal.",
+                      "title": title,
+                      "body": body,
                   },
                   "data": {
-                      "type": "update",
+                      "type": data_type,
                       "pack": os.environ.get("PACK_VERSION", ""),
                       "apk": os.environ.get("APK_VERSION", ""),
                   },
@@ -75,7 +102,7 @@ jobs:
                           "channel_id": "updates",
                           "icon": "ic_stat_cannellum",
                           "color": "#39FF6A",
-                          "tag": "update",
+                          "tag": tag,
                       },
                   },
               }
