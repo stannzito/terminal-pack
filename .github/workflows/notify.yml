@@ -1,6 +1,8 @@
 # Colocar em .github/workflows/notify.yml no repositório terminal-pack.
 # Quando manifest.json muda (atualização lançada), avisa os aparelhos
-# pelo FCM. A mensagem é só de dados: quem decide é o manifesto.
+# pelo FCM. A mensagem leva bloco notification: o sistema exibe
+# mesmo com o aplicativo fechado, como nos outros aplicativos.
+# Os dados seguem junto para o aplicativo conferir o manifesto.
 name: notify-update
 
 on:
@@ -57,12 +59,25 @@ jobs:
           message = {
               "message": {
                   "topic": "terminal-pack-updates",
+                  "notification": {
+                      "title": "Atualização disponível",
+                      "body": "Há uma atualização esperando "
+                              "autorização no terminal.",
+                  },
                   "data": {
                       "type": "update",
                       "pack": os.environ.get("PACK_VERSION", ""),
                       "apk": os.environ.get("APK_VERSION", ""),
                   },
-                  "android": {"priority": "high"},
+                  "android": {
+                      "priority": "high",
+                      "notification": {
+                          "channel_id": "updates",
+                          "icon": "ic_stat_cannellum",
+                          "color": "#39FF6A",
+                          "tag": "update",
+                      },
+                  },
               }
           }
           r = requests.post(
