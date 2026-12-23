@@ -11,13 +11,14 @@
     ]
   },
   "apk": {
-    "versionCode": 4,
-    "versionName": "1.1.2",
-    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.2.apk",
-    "sha256": "853a53475a4678216593b35bb5b6f6bbaca4a87a1c163424d89b0a6794a2f312",
+    "versionCode": 5,
+    "versionName": "1.1.3",
+    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.3.apk",
+    "sha256": "eb84257ed35c3a9f87c3a9310873387921bdc60c35f92b2ea63943d01a0f27e6",
     "notes": [
-      "Notificação de atualização chega com o aplicativo fechado",
-      "Manifesto lido sem cache"
+      "Atualização detectada ao voltar ao aplicativo",
+      "Pop-up de atualização em qualquer tela",
+      "Motivo de falha de checagem registrado no log"
     ]
   }
 }
