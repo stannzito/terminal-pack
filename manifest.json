@@ -9,5 +9,15 @@
       "Prova da notificação",
       "uma vontade estranha de smt"
     ]
+  },
+  "apk": {
+    "versionCode": 4,
+    "versionName": "1.1.2",
+    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.2.apk",
+    "sha256": "853a53475a4678216593b35bb5b6f6bbaca4a87a1c163424d89b0a6794a2f312",
+    "notes": [
+      "Notificação de atualização chega com o aplicativo fechado",
+      "Manifesto lido sem cache"
+    ]
   }
 }
