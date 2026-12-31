@@ -1,2 +1,3 @@
-# terminal-pack
-alterações internas do terminal 
+ops, página não encontrada.
+
+aparentemente, não era para você estar aqui...
