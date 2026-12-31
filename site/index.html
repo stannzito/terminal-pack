@@ -1,0 +1,1421 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" type="image/png" href="data:," />
+<title>Imaging Machine</title>
+<style>
+  @font-face {
+    font-family: "Orbitron";
+    src: url(data:font/woff2;base64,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) format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Segoe UI Variable", Tahoma, Verdana, sans-serif;
+    color: #10222e;
+    overflow: hidden;
+    height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, a.btn { min-height: 36px; font-family: inherit; }
+  button { cursor: pointer; }
+  svg.icon { display:block; width:100%; height:100%; }
+  .dicon .glyph svg.icon { filter:drop-shadow(0 5px 7px rgba(0,35,60,.5)); }
+  .titlebar .ticon svg.icon, .taskbtn .tdot svg.icon { filter:drop-shadow(0 1px 2px rgba(0,40,70,.45)); }
+  .feat .fic svg.icon, .startmenu .sm-item .sic svg.icon, .startmenu .sm-head .avatar svg.icon { filter:drop-shadow(0 3px 5px rgba(20,70,110,.35)); }
+  a.btn-download svg.icon { width:27px; height:27px; flex:0 0 27px; filter:drop-shadow(0 2px 3px rgba(0,60,20,.45)); }
+  .startmenu .sm-foot button.power svg.icon { display:inline-block; width:15px; height:15px; vertical-align:-2px; margin-right:7px; }
+  .caption button svg { display:block; width:12px; height:12px; margin:0 auto; filter:drop-shadow(0 1px 1px rgba(0,30,50,.55)); }
+  .caption .ic-restore { display:none; }
+  .window.maximized .caption .ic-restore { display:block; }
+  .window.maximized .caption .ic-max { display:none; }
+
+  /* ============ PAPEL DE PAREDE AURORA ============ */
+  .desktop {
+    position: fixed; inset: 0;
+    background:
+      radial-gradient(120% 90% at 85% -10%, rgba(190,255,225,.85), transparent 55%),
+      radial-gradient(90% 70% at 8% 110%, rgba(20,120,190,.9), transparent 60%),
+      radial-gradient(70% 55% at 70% 85%, rgba(0,200,170,.55), transparent 65%),
+      linear-gradient(160deg, #0a4d6e 0%, #0e7d8c 34%, #19a97e 62%, #0b5f86 100%);
+    overflow: hidden;
+  }
+  .aurora { position: absolute; inset: -20% -10%; pointer-events: none; }
+  .aurora i {
+    position: absolute; display: block; border-radius: 50%;
+    filter: blur(38px); mix-blend-mode: screen; opacity: .75;
+  }
+  .aurora i:nth-child(1){ width:75vw;height:34vh;left:-8%;top:6%;background:linear-gradient(90deg,transparent,#7dffce,#2fd4ff,transparent);transform:rotate(-14deg); }
+  .aurora i:nth-child(2){ width:65vw;height:26vh;right:-12%;top:26%;background:linear-gradient(90deg,transparent,#b6ff8f,#37e0b0,transparent);transform:rotate(-20deg);opacity:.55; }
+  .aurora i:nth-child(3){ width:80vw;height:30vh;left:2%;bottom:-4%;background:linear-gradient(90deg,transparent,#3fa9ff,#7dffce,transparent);transform:rotate(-9deg);opacity:.5; }
+  .streaks { position:absolute; inset:0; pointer-events:none; opacity:.5;
+    background:
+      repeating-linear-gradient(115deg, transparent 0 130px, rgba(255,255,255,.07) 130px 132px, transparent 132px 260px);
+  }
+  .bubble {
+    position:absolute; border-radius:50%; pointer-events:none;
+    background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.95), rgba(255,255,255,.18) 42%, rgba(160,230,255,.10) 70%, rgba(255,255,255,.35));
+    box-shadow: inset -6px -8px 16px rgba(120,200,255,.35), inset 4px 6px 12px rgba(255,255,255,.6), 0 10px 24px rgba(0,40,70,.18);
+    animation: float 9s ease-in-out infinite alternate;
+  }
+  @keyframes float { from { transform: translateY(0); } to { transform: translateY(-16px); } }
+  @media (prefers-reduced-motion: reduce){ .bubble{ animation:none; } }
+
+  /* ============ ÍCONES DA ÁREA DE TRABALHO ============ */
+  .icons {
+    position:absolute; top:14px; left:14px; z-index:2;
+    display:flex; flex-direction:column; gap:6px; width:96px;
+  }
+  .dicon {
+    background:none; border:1px solid transparent; border-radius:6px;
+    color:#fff; padding:8px 4px 6px; display:flex; flex-direction:column; align-items:center; gap:5px;
+    font-size:12px; line-height:1.15; text-shadow:0 1px 3px rgba(0,30,50,.9), 0 0 8px rgba(0,30,50,.6);
+  }
+  .dicon:hover, .dicon:focus-visible { background:rgba(190,230,255,.22); border-color:rgba(220,245,255,.55); outline:none; }
+  .dicon .glyph { width:48px; height:48px; display:block; }
+
+  /* ============ JANELAS AERO GLASS ============ */
+  .window {
+    position:absolute; z-index:5;
+    border-radius:9px 9px 7px 7px;
+    background: linear-gradient(180deg, rgba(205,235,250,.55), rgba(150,205,235,.42) 40%, rgba(120,185,225,.48));
+    -webkit-backdrop-filter: blur(14px) saturate(1.5);
+    backdrop-filter: blur(14px) saturate(1.5);
+    border:1px solid rgba(240,252,255,.75);
+    box-shadow: 0 18px 50px rgba(0,35,65,.5), 0 3px 12px rgba(0,35,65,.35), inset 0 0 0 1px rgba(70,130,175,.35), inset 0 1px 0 rgba(255,255,255,.9);
+    padding:0 7px 7px;
+    display:flex; flex-direction:column;
+    transform-origin:50% 50%;
+  }
+  .window.inactive { filter:saturate(.82) brightness(.985); }
+  .window.hidden-win { display:none; }
+  .window.maximized {
+    left:0 !important; top:0 !important;
+    width:100% !important; height:calc(100% - 46px) !important;
+    max-height:none !important;
+    border-radius:0;
+  }
+  /* sem !important no transform: a animação de abrir/fechar precisa vencê-lo */
+  #desktop .window.maximized { transform:none; }
+  .titlebar {
+    height:34px; flex:0 0 34px; display:flex; align-items:center; gap:8px;
+    padding:0 2px 0 9px; cursor:default; user-select:none; touch-action:none;
+    color:#0d2c40; font-size:13.5px; font-weight:600;
+    text-shadow:0 0 7px rgba(255,255,255,.95), 0 1px 0 rgba(255,255,255,.7);
+  }
+  .titlebar .ticon { width:21px;height:21px;flex:0 0 21px;display:block; }
+  .titlebar .ttitle { flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .caption { display:flex; gap:2px; align-self:flex-start; }
+  .caption button {
+    width:44px; height:20px; min-height:20px; border:1px solid rgba(20,50,75,.55); border-top:none;
+    color:#fff; font-size:11px; line-height:1; padding:0 0 3px;
+    background:linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,.08) 48%, rgba(0,0,0,.10) 52%, rgba(255,255,255,.18));
+    background-color:rgba(110,160,195,.55);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);
+  }
+  .caption button:first-child{ border-radius:0 0 0 5px; }
+  .caption button:last-child{ border-radius:0 0 5px 0; width:56px; background-color:rgba(196,84,66,.72); }
+  .caption button:hover{ filter:brightness(1.22); }
+  .caption button:last-child:hover{ background-color:rgba(226,84,54,.95); box-shadow:0 0 14px rgba(255,120,70,.8), inset 0 0 0 1px rgba(255,255,255,.4); }
+  .winbody {
+    background:linear-gradient(180deg,#f4fbff,#e8f3fa);
+    border:1px solid rgba(90,140,175,.55);
+    box-shadow:inset 0 0 0 1px #fff;
+    border-radius:3px; overflow:auto; flex:1; min-height:0;
+  }
+
+  /* janela principal */
+  #win-main { width:min(640px, calc(100vw - 150px)); left:50%; top:44%; transform:translate(-50%,-50%); max-height:calc(100dvh - 76px); }
+  #win-main.dragged { transform:none; }
+  #win-how { width:min(660px, calc(100vw - 150px)); left:calc(50% - 60px); top:52%; transform:translate(-50%,-50%); max-height:calc(100dvh - 76px); }
+  #win-how.dragged { transform:none; }
+  #win-profiles { width:min(620px, calc(100vw - 150px)); left:calc(50% + 40px); top:46%; transform:translate(-50%,-50%); max-height:calc(100dvh - 76px); }
+  #win-profiles.dragged { transform:none; }
+  #win-readme { width:min(480px, calc(100vw - 150px)); left:calc(50% + 90px); top:50%; transform:translate(-50%,-50%); max-height:calc(100dvh - 76px); }
+  #win-readme.dragged { transform:none; }
+
+  .hero { padding:26px 30px 8px; text-align:center; position:relative; overflow:hidden;
+    background:
+      radial-gradient(90% 130% at 50% -30%, rgba(140,230,255,.75), transparent 60%),
+      linear-gradient(180deg,#dff3fd,#f4fbff 75%);
+  }
+  .chrome-word {
+    margin:0; font-family:"Orbitron","Segoe UI",Tahoma,sans-serif;
+    font-size:clamp(34px,6.4vw,54px); font-weight:500; letter-spacing:.01em; line-height:.98;
+    background:linear-gradient(180deg,#bfe6fb 0%,#63b8e8 30%,#1f6fae 50%,#a5dcf7 53%,#2f8cc9 72%,#0a4066 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    filter:drop-shadow(0 2px 0 rgba(255,255,255,.85)) drop-shadow(0 5px 10px rgba(20,90,140,.35)) drop-shadow(0 12px 20px rgba(10,50,80,.28));
+  }
+  .hero .sub { margin:14px auto 0; max-width:54ch; font-size:15.5px; line-height:1.6; color:#2c4d63; }
+  .dl-ver { margin:14px 0 0; }
+  .ver {
+    display:inline-block; padding:4px 14px; border-radius:999px;
+    font-size:12.5px; font-weight:700; letter-spacing:.06em; color:#0c4a6e;
+    background:linear-gradient(180deg,#fff,#cdeefb); border:1px solid #8fc6e4;
+    box-shadow:inset 0 1px 0 #fff, 0 2px 6px rgba(20,90,140,.18);
+  }
+  .dl-zone { padding:18px 30px 6px; text-align:center; }
+  a.btn-download {
+    display:inline-flex; align-items:center; gap:12px; text-decoration:none;
+    padding:15px 34px; border-radius:8px; color:#fff; font-size:19px; font-weight:700;
+    text-shadow:0 1px 2px rgba(0,60,20,.55);
+    background:linear-gradient(180deg,#b9ec9a 0%,#7ed957 45%,#4caf2e 52%,#5cc63a 100%);
+    border:1px solid #2e7d1c;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.85), inset 0 -8px 14px rgba(20,90,10,.28), 0 6px 18px rgba(46,140,30,.4);
+  }
+  a.btn-download:hover { filter:brightness(1.07); }
+  a.btn-download:active { transform:translateY(1px); }
+  a.btn-download.downloading { filter:saturate(.72) brightness(.97); cursor:progress; }
+  a[data-dl][aria-disabled="true"] { cursor:progress; }
+  .dl-note { margin:10px 0 0; font-size:13px; color:#52758c; }
+  .features { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; padding:20px 26px 26px; }
+  .feat {
+    display:flex; gap:12px; align-items:flex-start; padding:13px 14px; border-radius:8px;
+    background:linear-gradient(180deg,#ffffff,#eef7fc); border:1px solid #c4dcea;
+    box-shadow:inset 0 1px 0 #fff, 0 2px 6px rgba(30,90,130,.08);
+  }
+  .feat .fic { flex:0 0 42px; width:42px;height:42px;display:block; }
+  .feat h3{ margin:1px 0 3px; font-size:14.5px; color:#123c57; }
+  .feat p{ margin:0; font-size:13px; line-height:1.45; color:#476a80; }
+
+  /* como funciona */
+  .how { padding:26px 28px 24px; background:radial-gradient(90% 120% at 50% -25%, rgba(140,230,255,.7), transparent 58%), linear-gradient(180deg,#e7f6fd,#f4fbff 72%); }
+  .how h2 { margin:0; text-align:center; font-size:19px; line-height:1.2; font-weight:700; color:#2c5d7d; }
+  .how-highlight { margin:10px 0 0; text-align:center; font-size:clamp(30px,5vw,40px); line-height:1.08; font-weight:800; letter-spacing:-.02em; color:#123c57; text-shadow:0 1px 0 rgba(255,255,255,.9); }
+  .how-intro { margin:12px auto 22px; max-width:52ch; text-align:center; font-size:14.5px; line-height:1.55; color:#3d6076; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .step { position:relative; padding:20px 16px 18px; border-radius:12px; text-align:center; background:linear-gradient(180deg,#ffffff,#eef7fc); border:1px solid #b9d4e6; box-shadow:inset 0 1px 0 #fff, 0 6px 16px rgba(30,90,130,.12); }
+  .step::before { content:""; position:absolute; inset:0 0 58% 0; border-radius:12px 12px 50% 50%/12px 12px 20px 20px; background:linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.04)); pointer-events:none; }
+  .step:not(:last-child)::after { content:"›"; position:absolute; top:52px; right:-13px; z-index:2; width:14px; color:#2f8cc9; font-size:30px; font-weight:800; line-height:1; text-shadow:0 1px 0 #fff; }
+  .step-num { position:relative; z-index:1; display:grid; place-items:center; width:46px; height:46px; margin:0 auto 12px; border-radius:50%; color:#fff; font-size:21px; font-weight:800; text-shadow:0 1px 2px rgba(0,45,75,.45); border:1px solid rgba(255,255,255,.9); box-shadow:inset 0 2px 4px rgba(255,255,255,.85), inset 0 -8px 14px rgba(0,55,95,.28), 0 5px 12px rgba(20,90,140,.28); }
+  .step:nth-child(1) .step-num { background:linear-gradient(155deg,#ffc46b,#d97c1e); }
+  .step:nth-child(2) .step-num { background:linear-gradient(155deg,#5fc6ee,#1466a8); }
+  .step:nth-child(3) .step-num { background:linear-gradient(155deg,#8fe388,#2f8f4e); }
+  .step h3 { position:relative; z-index:1; margin:0 0 8px; font-size:17px; color:#123c57; }
+  .step p { position:relative; z-index:1; margin:0; font-size:13.5px; line-height:1.55; color:#476a80; }
+  .step-plain p { padding-top:29px; }
+  .how-foot { margin:22px 0 0; text-align:center; font-size:15px; font-weight:700; color:#1466a8; text-shadow:0 1px 0 rgba(255,255,255,.9); }
+
+  /* perfis */
+  .profiles{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:22px 24px 8px; }
+  .profile{ border-radius:12px; padding:18px 16px 16px; color:#fff; position:relative; overflow:hidden; min-height:168px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.65), 0 8px 20px rgba(15,55,85,.28); }
+  .profile::after{ content:""; position:absolute; inset:0 0 55% 0; background:linear-gradient(rgba(255,255,255,.38),rgba(255,255,255,.02)); border-radius:12px 12px 50% 50%/12px 12px 22px 22px; pointer-events:none; }
+  .profile .pcode{ font-size:11px; font-weight:700; letter-spacing:.22em; opacity:.85; }
+  .profile h3{ margin:6px 0 8px; font-size:19px; letter-spacing:.05em; line-height:1.15; text-shadow:0 1px 3px rgba(0,0,0,.3); }
+  .profile p{ margin:0; font-size:13px; line-height:1.5; opacity:.95; position:relative; z-index:1; }
+  .p-sienna{ background:linear-gradient(155deg,#f6c177,#e08a4c 55%,#b35a24); }
+  .p-lazuli{ background:linear-gradient(155deg,#5fb8e8,#2470b8 55%,#123f74); }
+  .p-custom{ background:linear-gradient(155deg,#9db4c4,#5d7d94 55%,#33495c); }
+  .profiles-note{ padding:14px 26px 24px; font-size:14px; line-height:1.55; color:#3d6076; margin:0; }
+
+  /* leia-me */
+  .readme{ padding:22px 26px 24px; font-size:14.5px; line-height:1.6; color:#2c4d63; }
+  .readme h3{ margin:0 0 4px; font-size:19px; color:#123c57; }
+  .readme ol{ margin:14px 0; padding-left:22px; }
+  .readme li{ margin-bottom:10px; }
+  .readme .warn{ background:linear-gradient(180deg,#fffbe8,#fff3c4); border:1px solid #e3cf7a; border-radius:8px; padding:12px 14px; font-size:13.5px; box-shadow:inset 0 1px 0 #fff; }
+  .readme a.inline-dl{ color:#0c6fb8; font-weight:700; }
+
+  /* ============ BARRA DE TAREFAS ============ */
+  .taskbar {
+    position:fixed; left:0; right:0; bottom:0; z-index:60;
+    height:calc(46px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+    display:flex; align-items:center; gap:8px; padding:0 12px 0 69px;
+    background:linear-gradient(180deg, rgba(210,240,252,.55), rgba(90,150,190,.45) 48%, rgba(40,95,140,.55) 52%, rgba(80,140,185,.5));
+    -webkit-backdrop-filter:blur(14px) saturate(1.6); backdrop-filter:blur(14px) saturate(1.6);
+    border-top:1px solid rgba(245,253,255,.8);
+    box-shadow:0 -3px 18px rgba(0,40,70,.35), inset 0 1px 0 rgba(255,255,255,.65);
+    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  .orb {
+    position:absolute; left:10px; width:54px; height:54px;
+    bottom:calc(4px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); border-radius:50%;
+    border:1px solid rgba(230,250,255,.85); padding:0;
+    background:radial-gradient(circle at 34% 26%, rgba(255,255,255,.95), rgba(170,225,250,.55) 38%, rgba(40,120,180,.65) 72%, rgba(10,60,105,.85));
+    box-shadow:0 4px 14px rgba(0,40,75,.55), inset 0 2px 5px rgba(255,255,255,.9), inset 0 -8px 14px rgba(0,50,95,.55);
+    display:grid; place-items:center;
+  }
+  .orb:hover{ filter:brightness(1.13); }
+  .orb .panes{ display:grid; grid-template-columns:1fr 1fr; gap:2.5px; width:26px; height:26px; transform:perspective(60px) rotateY(-16deg) rotate(-4deg); }
+  .orb .panes i{ border-radius:3px 6px 3px 6px; box-shadow:inset 0 1px 2px rgba(255,255,255,.8); }
+  .orb .panes i:nth-child(1){ background:linear-gradient(140deg,#ff9a7a,#e84e2c); }
+  .orb .panes i:nth-child(2){ background:linear-gradient(140deg,#b5ec8a,#4caf2e); }
+  .orb .panes i:nth-child(3){ background:linear-gradient(140deg,#8fd4ff,#1c7fd4); }
+  .orb .panes i:nth-child(4){ background:linear-gradient(140deg,#ffe98a,#f2b01e); }
+  .taskbtns{ display:flex; gap:6px; flex:1; overflow-x:auto; scrollbar-width:none; }
+  .taskbtns::-webkit-scrollbar{ display:none; }
+  .taskbtn {
+    display:inline-flex; align-items:center; gap:8px; padding:7px 16px 7px 11px; border-radius:6px;
+    color:#fff; font-size:13px; font-weight:600; white-space:nowrap;
+    text-shadow:0 1px 3px rgba(0,35,60,.8);
+    background:linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.10) 48%, rgba(0,0,0,.12) 52%, rgba(255,255,255,.16));
+    border:1px solid rgba(235,250,255,.5);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.55);
+  }
+  .taskbtn .tdot{ width:20px;height:20px;flex:0 0 20px;display:block; }
+  .taskbtn{ transition:background .18s ease, border-color .18s ease, opacity .18s ease, box-shadow .18s ease; }
+  .taskbtn:hover{ background:linear-gradient(180deg, rgba(255,255,255,.48), rgba(205,240,255,.24) 48%, rgba(70,150,200,.28) 52%, rgba(215,245,255,.34)); border-color:rgba(255,255,255,.75); }
+  .taskbtn.active{ background:linear-gradient(180deg, rgba(255,255,255,.62), rgba(190,235,255,.36) 48%, rgba(60,140,190,.42) 52%, rgba(200,240,255,.46)); border-color:rgba(255,255,255,.92); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), inset 0 0 12px rgba(190,235,255,.55), 0 0 10px rgba(160,225,255,.35); }
+  .taskbtn.min{ opacity:.78; }
+  /* fixo na barra, mas fechado: sem vidro, como aplicativo fixado e não aberto no Windows 7 */
+  .taskbtn.closed{ background:transparent; border-color:transparent; box-shadow:none; }
+  .taskbtn.closed:hover{ background:linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.10) 48%, rgba(0,0,0,.12) 52%, rgba(255,255,255,.16)); border-color:rgba(235,250,255,.5); }
+  @keyframes taskbtn-in{ from{ opacity:0; transform:translateY(7px) scale(.96); } }
+  .taskbtn.enter{ animation:taskbtn-in .22s ease-out; }
+  @media (prefers-reduced-motion: reduce){ .taskbtn.enter{ animation:none; } .taskbtn{ transition:none; } }
+  .clock {
+    color:#fff; text-align:center; line-height:1.15; padding:4px 10px; border-radius:6px;
+    text-shadow:0 1px 3px rgba(0,35,60,.85); font-size:13px; font-weight:600; white-space:nowrap;
+  }
+  .clock small{ display:block; font-size:10.5px; font-weight:400; opacity:.9; }
+
+  /* menu iniciar: sobe deslizando de baixo e pousa macio, sem tranco no fim */
+  .startmenu {
+    position:fixed; left:8px; bottom:56px; z-index:70; width:min(340px, calc(100vw - 16px));
+    border-radius:10px; padding:7px;
+    background:linear-gradient(180deg, rgba(205,235,250,.6), rgba(130,190,228,.5));
+    -webkit-backdrop-filter:blur(16px) saturate(1.6); backdrop-filter:blur(16px) saturate(1.6);
+    border:1px solid rgba(240,252,255,.8);
+    box-shadow:0 18px 50px rgba(0,35,65,.55), inset 0 1px 0 rgba(255,255,255,.9);
+    display:none;
+    transform-origin:34px 100%;
+  }
+  .startmenu.open{ display:block; }
+  .startmenu .sm-body{ background:linear-gradient(180deg,#f7fcff,#e9f4fb); border:1px solid rgba(90,140,175,.5); border-radius:6px; overflow:hidden; }
+  .startmenu .sm-head{ display:flex; gap:12px; align-items:center; padding:14px 16px; background:linear-gradient(120deg,#0e6ea8,#19a97e); color:#fff; }
+  .startmenu .sm-head .avatar{ width:48px;height:48px;flex:0 0 48px;display:block; }
+  .startmenu .sm-head b{ font-size:16px; display:block; }
+  .startmenu .sm-head span{ font-size:12px; opacity:.9; }
+  .startmenu button.sm-item, .startmenu a.sm-item {
+    display:flex; align-items:center; gap:12px; width:100%; text-align:left; text-decoration:none;
+    background:none; border:none; padding:11px 16px; font-size:14px; color:#173e57; min-height:44px;
+  }
+  .startmenu .sm-item:hover{ background:linear-gradient(180deg,#cdeefb,#a9dcf5); }
+  .startmenu .sm-item .sic{ width:33px;height:33px;flex:0 0 33px;display:block; }
+  .startmenu .sm-foot{ display:flex; gap:8px; padding:10px 12px; border-top:1px solid #c4dcea; background:#eef7fc; }
+  .startmenu .sm-foot button{
+    flex:1; border-radius:6px; border:1px solid #8fb8d2; color:#173e57; font-weight:600; font-size:13px; padding:8px;
+    background:linear-gradient(180deg,#fff,#d9ecf7); box-shadow:inset 0 1px 0 #fff;
+  }
+  .startmenu .sm-foot button.power{ color:#fff; border-color:#8f1d14; background:linear-gradient(180deg,#f08a7d,#d92b20 52%,#e0442e); text-shadow:0 1px 2px rgba(90,10,0,.55); box-shadow:inset 0 1px 0 rgba(255,255,255,.55), inset 0 -6px 10px rgba(120,10,0,.28); }
+  .startmenu .sm-foot button.power:hover{ filter:brightness(1.08); }
+
+  /* notificação estilo Windows 7: caixinha clara, rabicho para a barra de tarefas, só o x */
+  .balloon {
+    position:fixed; right:14px; z-index:80; width:min(340px, calc(100vw - 28px));
+    bottom:calc(58px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+    background:linear-gradient(180deg,#ffffff 0%,#f4f7f9 72%,#e9eef2 100%);
+    border:1px solid #7e8b96; border-radius:6px;
+    padding:12px 32px 14px 13px; font-size:13px; line-height:1.45; color:#1c1c1c;
+    box-shadow:0 6px 22px rgba(0,25,45,.42), inset 0 1px 0 #fff;
+    display:none; gap:11px; align-items:flex-start;
+  }
+  .balloon::after{
+    content:""; position:absolute; right:36px; bottom:-8px; width:15px; height:15px;
+    background:#edf1f4; border-right:1px solid #7e8b96; border-bottom:1px solid #7e8b96;
+    transform:rotate(45deg) skew(8deg,8deg);
+    box-shadow:3px 3px 6px rgba(0,25,45,.18);
+  }
+  .balloon.show{ display:flex; animation:balloon-in .22s ease-out; }
+  @keyframes balloon-in{ from{ opacity:0; transform:translateY(8px); } }
+  @media (prefers-reduced-motion: reduce){ .balloon.show{ animation:none; } }
+  .balloon-icon{ flex:0 0 33px; width:33px; height:33px; margin-top:1px; display:block; }
+  .balloon-icon svg.icon{ filter:drop-shadow(0 2px 3px rgba(20,80,20,.35)); }
+  .balloon-body{ flex:1; min-width:0; }
+  .balloon b{ display:block; margin-bottom:3px; font-size:14.5px; font-weight:600; line-height:1.3; color:#1d5296; }
+  .balloon-close{
+    position:absolute; top:4px; right:5px; width:23px; height:23px; min-height:23px;
+    display:grid; place-items:center; padding:0;
+    background:none; border:1px solid transparent; border-radius:3px; color:#8a8a8a;
+  }
+  .balloon-close svg{ display:block; width:10px; height:10px; }
+  .balloon-close:hover{ color:#2b2b2b; background:linear-gradient(180deg,#ffffff,#dde6ec); border-color:#b6c2cc; }
+  .balloon-close:focus-visible{ outline:2px solid #1d6fb8; outline-offset:1px; }
+
+  /* ============ CELULAR ============
+     Sem rolagem: a área de trabalho ocupa exatamente a tela, os ícones
+     ficam numa faixa compacta no topo e cada janela flutua centrada no
+     espaço entre os ícones e a barra de tarefas, cabendo inteira nele.
+     Janelas abertas empilham como no desktop (a ativa por cima), em vez
+     de se enfileirarem para baixo pedindo rolagem da página. Os tamanhos
+     abaixo já são os compactos; telas mais baixas apertam mais um pouco
+     nos blocos seguintes, para o conteúdo continuar cabendo sem rolar
+     nem dentro da janela. */
+  @media (max-width: 760px) {
+    html, body{ height:100dvh; overflow:hidden; }
+    .desktop{
+      --icons-h:64px;
+      --task-reserve:calc(60px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      position:fixed; inset:0; padding:0;
+    }
+    .icons{
+      position:relative; top:auto; left:auto; z-index:2;
+      width:auto; height:var(--icons-h); margin:8px 8px 0;
+      flex-direction:row; flex-wrap:nowrap; gap:4px;
+    }
+    .dicon{
+      flex:1 1 0; min-width:0; width:auto; height:100%;
+      padding:5px 2px 4px; gap:3px; justify-content:flex-start;
+      font-size:10.5px; line-height:1.12;
+    }
+    .dicon .glyph{ width:34px; height:34px; }
+    .window{
+      position:absolute;
+      left:8px !important; right:8px;
+      top:calc(50% + (var(--icons-h) + 16px - var(--task-reserve)) / 2) !important;
+      width:auto !important; height:fit-content;
+      max-height:calc(100dvh - var(--icons-h) - 16px - var(--task-reserve) - 8px) !important;
+      margin:0; padding:0 5px 5px;
+    }
+    /* sem !important: a animação de abrir/fechar precisa vencer o transform */
+    #desktop .window{ transform:translateY(-50%); }
+    .window.maximized{
+      position:fixed; left:0 !important; right:0; top:0 !important;
+      width:100% !important; height:calc(100dvh - 52px) !important;
+      max-height:none !important; margin:0; z-index:55 !important;
+    }
+    .titlebar{ height:30px; flex-basis:30px; gap:6px; padding:0 1px 0 8px; font-size:12.5px; cursor:default; }
+    .titlebar .ticon{ width:18px; height:18px; flex-basis:18px; }
+    .caption button{ width:40px; height:25px; min-height:25px; }
+    .caption button:last-child{ width:48px; }
+
+    /* janela principal */
+    .hero{ padding:14px 16px 2px; }
+    .chrome-word{ font-size:clamp(26px, 8.2vw, 32px); }
+    .hero .sub{ margin-top:9px; font-size:clamp(11.5px, 3.33vw, 13px); line-height:1.5; }
+    .dl-zone{ padding:11px 16px 2px; }
+    a.btn-download{ width:100%; justify-content:center; gap:10px; font-size:16.5px; padding:12px 16px; }
+    a.btn-download svg.icon{ width:24px; height:24px; flex-basis:24px; }
+    .dl-ver{ margin-top:9px; }
+    .ver{ padding:3px 12px; font-size:11.5px; }
+    .dl-note{ margin-top:7px; font-size:12px; line-height:1.4; }
+    .features{ grid-template-columns:repeat(2, 1fr); gap:8px; padding:11px 12px 12px; }
+    .feat{ display:block; padding:10px; }
+    .feat::after{ content:""; display:block; clear:both; }
+    .feat .fic{ float:left; width:26px; height:26px; margin:1px 8px 3px 0; }
+    .feat h3{ margin:0 0 3px; font-size:clamp(11.5px, 3.2vw, 12.5px); line-height:1.25; }
+    .feat p{ font-size:clamp(10.7px, 2.95vw, 11.5px); line-height:1.4; }
+
+    /* como funciona: passos em linhas enxutas, número ao lado do texto */
+    .how{ padding:16px 16px 14px; }
+    .how h2{ font-size:16px; }
+    .how-highlight{ margin-top:6px; font-size:clamp(22px, 6.9vw, 27px); }
+    .how-intro{ margin:8px auto 14px; font-size:13px; line-height:1.5; }
+    .steps{ grid-template-columns:1fr; gap:8px; }
+    .step{
+      display:grid; grid-template-columns:38px 1fr; column-gap:11px;
+      align-content:center; text-align:left; padding:11px 13px;
+    }
+    .step:not(:last-child)::after{ display:none; }
+    .step-num{ grid-row:1 / span 2; align-self:center; width:38px; height:38px; margin:0; font-size:18px; }
+    .step h3{ margin:0 0 3px; font-size:15px; }
+    .step p{ font-size:12.5px; line-height:1.45; }
+    .step-plain p{ padding-top:0; }
+    .how-foot{ margin-top:13px; font-size:14px; }
+
+    /* perfis */
+    .profiles{ grid-template-columns:1fr; gap:8px; padding:14px 14px 6px; }
+    .profile{ min-height:0; padding:12px 15px 11px; }
+    .profile .pcode{ font-size:10.5px; }
+    .profile h3{ margin:3px 0 4px; font-size:clamp(14.5px, 4.36vw, 17px); line-height:1.12; }
+    .profile p{ font-size:12.5px; line-height:1.45; }
+    .profiles-note{ padding:9px 16px 14px; font-size:13px; line-height:1.5; }
+
+    /* leia-me */
+    .readme{ padding:16px 18px 14px; font-size:clamp(12px, 3.46vw, 13.5px); line-height:1.55; }
+    .readme h3{ font-size:17px; margin-bottom:2px; }
+    .readme p{ margin:6px 0; }
+    .readme ol{ margin:10px 0; padding-left:20px; }
+    .readme li{ margin-bottom:7px; }
+    .readme .warn{ padding:10px 12px; font-size:12.5px; line-height:1.5; }
+
+    /* menu iniciar e balão cabendo acima da barra */
+    .startmenu{
+      left:8px; width:min(330px, calc(100vw - 16px));
+      bottom:calc(58px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      max-height:calc(100dvh - 72px - max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      overflow:auto;
+    }
+    .startmenu .sm-head{ gap:10px; padding:11px 14px; }
+    .startmenu .sm-head .avatar{ width:40px; height:40px; flex-basis:40px; }
+    .startmenu .sm-head b{ font-size:15px; }
+    .startmenu button.sm-item, .startmenu a.sm-item{ gap:10px; padding:9px 14px; font-size:13.5px; min-height:42px; }
+    .startmenu .sm-item .sic{ width:29px; height:29px; flex-basis:29px; }
+    .startmenu .sm-foot{ padding:8px 10px; }
+    .startmenu .sm-foot button{ padding:7px; min-height:38px; }
+    .balloon{ right:12px; width:min(340px, calc(100vw - 24px)); padding:11px 30px 12px 12px; font-size:12.5px; }
+    .balloon-icon{ flex-basis:30px; width:30px; height:30px; }
+
+    .taskbar{ padding-left:63px; height:calc(52px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+    .orb{ width:48px; height:48px; bottom:calc(6px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+    .taskbtn{ padding:7px 10px; min-height:38px; }
+    .taskbtn .tlabel{ display:none; }
+    .clock{ padding:4px 6px; font-size:12.5px; }
+    .clock small{ display:none; }
+  }
+
+  /* celular mais baixo (ex.: 390×844 na casca, com a barra inferior
+     comendo o rodapé): aperta mais um degrau */
+  @media (max-width: 760px) and (max-height: 920px) {
+    .desktop{ --icons-h:54px; }
+    .dicon{ padding:4px 2px 3px; gap:2px; font-size:10px; }
+    .dicon .glyph{ width:28px; height:28px; }
+    .titlebar{ height:28px; flex-basis:28px; font-size:12px; }
+    .caption button{ width:38px; height:24px; min-height:24px; }
+    .caption button:last-child{ width:46px; }
+    .hero{ padding:10px 14px 1px; }
+    .chrome-word{ font-size:28px; }
+    .hero .sub{ margin-top:6px; font-size:11.5px; line-height:1.45; }
+    .dl-zone{ padding:9px 14px 1px; }
+    a.btn-download{ font-size:15.5px; padding:9px 14px; }
+    a.btn-download svg.icon{ width:22px; height:22px; flex-basis:22px; }
+    .dl-ver{ margin-top:7px; }
+    .ver{ padding:2px 11px; font-size:11px; }
+    .dl-note{ margin-top:5px; font-size:11.5px; line-height:1.35; }
+    .features{ gap:7px; padding:9px 11px 10px; }
+    .feat{ padding:8px 9px; }
+    .feat .fic{ width:22px; height:22px; margin-right:7px; }
+    .feat h3{ margin-bottom:2px; font-size:12px; }
+    .feat p{ font-size:10.7px; line-height:1.35; }
+    .how{ padding:13px 14px 11px; }
+    .how h2{ font-size:15px; }
+    .how-highlight{ margin-top:4px; font-size:24px; }
+    .how-intro{ margin:6px auto 11px; font-size:12px; line-height:1.45; }
+    .steps{ gap:7px; }
+    .step{ grid-template-columns:34px 1fr; column-gap:10px; padding:9px 11px; }
+    .step-num{ width:34px; height:34px; font-size:16px; }
+    .step h3{ font-size:14px; }
+    .step p{ font-size:12px; line-height:1.4; }
+    .how-foot{ margin-top:10px; font-size:13.5px; }
+    .profiles{ gap:7px; padding:11px 12px 4px; }
+    .profile{ padding:10px 13px 9px; }
+    .profile .pcode{ font-size:10px; }
+    .profile h3{ margin:2px 0 3px; font-size:15.5px; }
+    .profile p{ font-size:12px; line-height:1.4; }
+    .profiles-note{ padding:7px 14px 11px; font-size:12.5px; line-height:1.45; }
+    .readme{ padding:13px 15px 11px; font-size:12.5px; line-height:1.5; }
+    .readme h3{ font-size:16px; }
+    .readme ol{ margin:8px 0; }
+    .readme li{ margin-bottom:5px; }
+    .readme .warn{ padding:8px 10px; font-size:12px; }
+    .startmenu .sm-head{ padding:9px 13px; }
+    .startmenu .sm-head .avatar{ width:36px; height:36px; flex-basis:36px; }
+    .startmenu button.sm-item, .startmenu a.sm-item{ padding:8px 13px; min-height:40px; }
+    .startmenu .sm-item .sic{ width:27px; height:27px; flex-basis:27px; }
+  }
+
+  /* celular bem baixo (ex.: 390×758 na casca): aperta de novo */
+  @media (max-width: 760px) and (max-height: 790px) {
+    .desktop{ --icons-h:48px; }
+    .dicon{ font-size:9.5px; }
+    .dicon .glyph{ width:24px; height:24px; }
+    .titlebar{ height:26px; flex-basis:26px; }
+    .caption button{ width:36px; height:23px; min-height:23px; }
+    .caption button:last-child{ width:44px; }
+    .hero{ padding:7px 12px 0; }
+    .chrome-word{ font-size:24px; }
+    .hero .sub{ margin-top:5px; font-size:11px; line-height:1.4; }
+    .dl-zone{ padding:6px 12px 0; }
+    a.btn-download{ font-size:14.5px; padding:8px 12px; }
+    .dl-ver{ margin-top:5px; }
+    .dl-note{ margin-top:3px; font-size:10.5px; line-height:1.32; }
+    .features{ gap:6px; padding:7px 9px 8px; }
+    .feat{ padding:7px 8px; }
+    .feat .fic{ width:20px; height:20px; margin-right:6px; }
+    .feat h3{ font-size:11px; }
+    .feat p{ font-size:10.3px; line-height:1.3; }
+    .how{ padding:11px 12px 9px; }
+    .how-highlight{ font-size:22px; }
+    .how-intro{ margin:5px auto 9px; font-size:11.5px; }
+    .step{ grid-template-columns:31px 1fr; padding:8px 10px; }
+    .step-num{ width:31px; height:31px; font-size:15px; }
+    .step h3{ font-size:13.5px; }
+    .step p{ font-size:11.5px; line-height:1.38; }
+    .how-foot{ margin-top:8px; font-size:13px; }
+    .profiles{ gap:6px; padding:9px 11px 3px; }
+    .profile{ padding:8px 12px 8px; }
+    .profile h3{ font-size:14.5px; }
+    .profile p{ font-size:11.5px; line-height:1.38; }
+    .profiles-note{ padding:6px 12px 9px; font-size:12px; line-height:1.42; }
+    .readme{ padding:11px 13px 9px; font-size:12px; line-height:1.47; }
+    .readme li{ margin-bottom:4px; }
+    .readme .warn{ padding:7px 9px; font-size:11.5px; }
+  }
+
+  /* telas muito baixas (ex.: 375×667): mantém tudo alcançável */
+  @media (max-width: 760px) and (max-height: 710px) {
+    .desktop{ --icons-h:42px; }
+    .dicon{ font-size:9px; }
+    .dicon .glyph{ width:20px; height:20px; }
+    .hero{ padding:5px 10px 0; }
+    .chrome-word{ font-size:21px; }
+    .hero .sub{ margin-top:4px; font-size:10.5px; line-height:1.35; }
+    a.btn-download{ font-size:14px; padding:7px 12px; }
+    .dl-note{ font-size:10px; }
+    .features{ gap:4px; padding:6px 7px 7px; }
+    .feat{ padding:5px 6px; }
+    .feat .fic{ width:17px; height:17px; margin-right:5px; }
+    .feat h3{ font-size:10.5px; }
+    .feat p{ font-size:9.8px; line-height:1.28; }
+    .how-highlight{ font-size:20px; }
+    .how-intro{ font-size:11px; }
+    .step{ grid-template-columns:28px 1fr; padding:7px 9px; }
+    .step-num{ width:28px; height:28px; }
+    .step p{ font-size:11px; }
+    .profile{ padding:7px 11px; }
+    .profile h3{ font-size:13.5px; }
+    .profile p{ font-size:11px; }
+    .profiles-note{ font-size:11.5px; }
+    .readme{ font-size:11.5px; line-height:1.42; }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9f79b"/><stop offset=".52" stop-color="#6fd13f"/><stop offset="1" stop-color="#2e8f1c"/></linearGradient>
+<linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe1a8"/><stop offset=".55" stop-color="#f59a3e"/><stop offset="1" stop-color="#c05f14"/></linearGradient>
+<linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#aee6ff"/><stop offset=".55" stop-color="#35a4e0"/><stop offset="1" stop-color="#0d5f9e"/></linearGradient>
+<linearGradient id="gGrey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4f8"/><stop offset=".55" stop-color="#a9bfce"/><stop offset="1" stop-color="#5d7d94"/></linearGradient>
+<linearGradient id="gDoc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e6f1f8"/><stop offset="1" stop-color="#c3d9e8"/></linearGradient>
+<linearGradient id="gBin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".55" stop-color="#cfe8f5"/><stop offset="1" stop-color="#8fb8ce"/></linearGradient>
+<radialGradient id="gDrop" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#e2fbff"/><stop offset=".4" stop-color="#5fd0f2"/><stop offset=".75" stop-color="#1283c4"/><stop offset="1" stop-color="#0a4d7a"/></radialGradient>
+<linearGradient id="gShield" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d2f7a8"/><stop offset=".5" stop-color="#6fd13f"/><stop offset="1" stop-color="#237d16"/></linearGradient>
+<linearGradient id="gScreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12586b"/><stop offset=".7" stop-color="#08303e"/><stop offset="1" stop-color="#041c26"/></linearGradient>
+<linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bff1ff"/><stop offset="1" stop-color="#5fc6ee"/></linearGradient>
+<linearGradient id="gBezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6d7a"/><stop offset="1" stop-color="#1c262e"/></linearGradient>
+</defs>
+
+<symbol id="ic-canela" viewBox="0 0 48 48">
+<!-- PNG do próprio aplicativo: canela sozinha, fundo transparente, embutido no arquivo único.
+     A arte ocupa só o centro do quadro 256x256, então é ampliada aqui para ter o mesmo
+     peso visual dos demais ícones em cada tamanho, sem fundo quadrado. -->
+<image href="data:image/png;base64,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" x="-21.6" y="-22.5" width="92" height="92" preserveAspectRatio="xMidYMid meet"/>
+</symbol>
+
+<symbol id="ic-how" viewBox="0 0 48 48">
+<rect x="4.5" y="32" width="12.5" height="11.5" rx="2.5" fill="url(#gOrange)" stroke="rgba(120,60,10,.45)"/>
+<rect x="17.8" y="22.5" width="12.5" height="21" rx="2.5" fill="url(#gBlue)" stroke="rgba(10,60,100,.45)"/>
+<rect x="31" y="13" width="12.5" height="30.5" rx="2.5" fill="url(#gGreen)" stroke="rgba(20,90,15,.45)"/>
+<rect x="6" y="33.5" width="9.5" height="4" rx="2" fill="#ffffff" opacity=".45"/>
+<rect x="19.3" y="24" width="9.5" height="4" rx="2" fill="#ffffff" opacity=".45"/>
+<rect x="32.5" y="14.5" width="9.5" height="4" rx="2" fill="#ffffff" opacity=".45"/>
+<circle cx="10.7" cy="39.6" r="2.5" fill="#ffffff" opacity=".92"/>
+<circle cx="24" cy="35.5" r="2.5" fill="#ffffff" opacity=".92"/>
+<circle cx="37.2" cy="31.5" r="2.5" fill="#ffffff" opacity=".92"/>
+<path d="M7 27.5Q22 12 38.5 6.5" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round"/>
+<path d="M7 27.5Q22 12 38.5 6.5" fill="none" stroke="#0d5f9e" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M31.5 5.2l8.2.6-2.2 7.8z" fill="#0d5f9e" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="ic-profiles" viewBox="0 0 48 48">
+<g transform="rotate(-15 24 42)"><rect x="13" y="8" width="21" height="31" rx="3.5" fill="url(#gOrange)" stroke="rgba(120,60,10,.5)"/><rect x="15.5" y="10.5" width="16" height="7" rx="3" fill="#ffffff" opacity=".4"/></g>
+<g transform="rotate(15 24 42)"><rect x="14" y="8" width="21" height="31" rx="3.5" fill="url(#gGrey)" stroke="rgba(50,75,95,.5)"/><rect x="16.5" y="10.5" width="16" height="7" rx="3" fill="#ffffff" opacity=".4"/></g>
+<rect x="13.5" y="6.5" width="21" height="32" rx="3.5" fill="url(#gBlue)" stroke="rgba(10,60,100,.55)"/>
+<rect x="16" y="9" width="16" height="7.5" rx="3.2" fill="#ffffff" opacity=".42"/>
+<circle cx="24" cy="18.5" r="5" fill="#ffffff"/>
+<path d="M15.8 31.5a8.2 6.4 0 0 1 16.4 0z" fill="#ffffff"/>
+<rect x="18.5" y="34" width="11" height="2.2" rx="1.1" fill="#ffffff" opacity=".85"/>
+</symbol>
+
+<symbol id="ic-readme" viewBox="0 0 48 48">
+<path d="M13 4h15l8 8v31a1.5 1.5 0 0 1-1.5 1.5h-20A1.5 1.5 0 0 1 13 43z" fill="url(#gDoc)" stroke="#7fa6bf"/>
+<path d="M28 4v8h8z" fill="#bcd8ea" stroke="#7fa6bf" stroke-linejoin="round"/>
+<rect x="17.5" y="15" width="13" height="3.4" rx="1.7" fill="#0d6fb8"/>
+<rect x="17.5" y="22.5" width="14.5" height="2.4" rx="1.2" fill="#8fb8ce"/>
+<rect x="17.5" y="27.5" width="14.5" height="2.4" rx="1.2" fill="#8fb8ce"/>
+<rect x="17.5" y="32.5" width="10" height="2.4" rx="1.2" fill="#8fb8ce"/>
+<rect x="17.5" y="37.5" width="12" height="2.4" rx="1.2" fill="#b9d4e6"/>
+<polygon points="15,6 24,6 17,42 15,42" fill="#ffffff" opacity=".35"/>
+</symbol>
+
+<symbol id="ic-trash" viewBox="0 0 48 48">
+<path d="M12.5 14h23l-2.4 28.4a3.2 3.2 0 0 1-3.2 2.9H18.1a3.2 3.2 0 0 1-3.2-2.9z" fill="url(#gBin)" stroke="#5d87a0"/>
+<path d="M18.5 18.5 19.6 41M24 18.5V41.5M29.5 18.5 28.4 41" stroke="#7fa6bf" stroke-width="1.6" opacity=".65"/>
+<rect x="9.5" y="9" width="29" height="5.6" rx="2.8" fill="#e8f4fb" stroke="#5d87a0"/>
+<rect x="11" y="10" width="26" height="2.2" rx="1.1" fill="#ffffff" opacity=".8"/>
+<g fill="none" stroke="#2f9e5f" stroke-width="2.7" stroke-linecap="round">
+<path d="M27.8 22.6a6.8 6.8 0 0 1 2.9 5.6"/>
+<path d="M28.6 33.4a6.8 6.8 0 0 1-9.2 0"/>
+<path d="M17.3 28.2a6.8 6.8 0 0 1 2.9-5.6"/>
+</g>
+<path d="M30.9 24.2l.4 4.6-4.4-1.4zM25.2 36l-4.4-.9 3.2-3.2zM15.9 26.4l4 2.3-4.3 1.7z" fill="#2f9e5f"/>
+<polygon points="14.5,16 19,16 20,43 16.8,43" fill="#ffffff" opacity=".38"/>
+</symbol>
+
+<symbol id="ic-download" viewBox="0 0 48 48">
+<circle cx="24" cy="24" r="19.5" fill="url(#gGreen)" stroke="#ffffff" stroke-width="2"/>
+<ellipse cx="24" cy="13.5" rx="13" ry="5.5" fill="#ffffff" opacity=".45"/>
+<path d="M24 13v16.5M16 22l8 8 8-8" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 36.5h18" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+
+<symbol id="ic-batch" viewBox="0 0 48 48">
+<g transform="rotate(-9 24 24)">
+<rect x="7" y="9" width="31" height="25" rx="3" fill="#ffffff" stroke="#9db9cf"/>
+<rect x="10" y="12" width="25" height="16" fill="url(#gSky)"/>
+<circle cx="28.5" cy="17" r="3" fill="#ffd98a"/>
+<path d="M10 28l8-7 6 5 5-4 6 6z" fill="#2f8f4e"/>
+</g>
+<g transform="rotate(6 26 30)">
+<rect x="11" y="17" width="31" height="25" rx="3" fill="#ffffff" stroke="#7fa6bf"/>
+<rect x="14" y="20" width="25" height="16" fill="url(#gSky)"/>
+<circle cx="32.5" cy="25" r="3" fill="#f59a3e"/>
+<path d="M14 36l8-7 6 5 5-4 6 6z" fill="#1466a8"/>
+<polygon points="14,20 22,20 17,36 14,36" fill="#ffffff" opacity=".35"/>
+</g>
+</symbol>
+
+<symbol id="ic-drop" viewBox="0 0 48 48">
+<path d="M24 4.5C24 4.5 10 21.5 10 30.5a14 13.5 0 0 0 28 0C38 21.5 24 4.5 24 4.5z" fill="url(#gDrop)" stroke="#0a4d7a"/>
+<ellipse cx="17.8" cy="28.5" rx="3.8" ry="7" transform="rotate(-16 17.8 28.5)" fill="#ffffff" opacity=".75"/>
+<path d="M15.5 36.5q4.2-4.4 8.5 0t8.5 0" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+</symbol>
+
+<symbol id="ic-shield" viewBox="0 0 48 48">
+<path d="M24 4l15 5v12c0 10.2-6.6 17.8-15 22.5C15.6 38.8 9 31.2 9 21V9z" fill="url(#gShield)" stroke="#14590e"/>
+<path d="M24 8.2 35.4 12v9c0 8-4.9 14-11.4 17.8C17.5 35 12.6 29 12.6 21v-9z" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.6"/>
+<path d="M16.5 24.2l5.4 5.4L32.8 18.4" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 4l15 5v7.5C32 12.6 16 12.6 9 16.5V9z" fill="#ffffff" opacity=".35"/>
+</symbol>
+
+<symbol id="ic-terminal" viewBox="0 0 48 48">
+<rect x="4.5" y="7.5" width="39" height="28" rx="3.5" fill="url(#gBezel)" stroke="rgba(10,25,35,.6)"/>
+<rect x="8" y="11" width="32" height="21" rx="1.5" fill="url(#gScreen)"/>
+<path d="M13 16.5l6.5 4.8-6.5 4.8" fill="none" stroke="#7dffce" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.5 27.5h8.5" stroke="#7dffce" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="34.5" y="14.5" width="2.6" height="7" rx="1.3" fill="#ff9ec4" opacity=".9"/>
+<rect x="34.5" y="23.5" width="2.6" height="5" rx="1.3" fill="#5fd0f2" opacity=".9"/>
+<polygon points="9,11 19,11 13,32 9,32" fill="#ffffff" opacity=".16"/>
+<path d="M19.5 35.5h9l2.2 6H17.3z" fill="#33424e"/>
+<rect x="12.5" y="41.5" width="23" height="3.2" rx="1.6" fill="#22303a"/>
+</symbol>
+
+<symbol id="ic-power" viewBox="0 0 48 48">
+<path d="M24 5v15" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<path d="M13.8 13.2a14 14 0 1 0 20.4 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+</symbol>
+</svg>
+<div class="desktop" id="desktop">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="streaks" aria-hidden="true"></div>
+  <div class="bubble" style="width:74px;height:74px;right:9%;top:12%;" aria-hidden="true"></div>
+  <div class="bubble" style="width:38px;height:38px;right:20%;top:30%;animation-delay:-3s;" aria-hidden="true"></div>
+  <div class="bubble" style="width:52px;height:52px;left:16%;bottom:18%;animation-delay:-5s;" aria-hidden="true"></div>
+  <div class="bubble" style="width:26px;height:26px;right:6%;bottom:26%;animation-delay:-1.5s;" aria-hidden="true"></div>
+
+  <nav class="icons" aria-label="Área de trabalho">
+    <button class="dicon" data-open="win-main"><span class="glyph"><svg class="icon" aria-hidden="true"><use href="#ic-canela"/></svg></span>Imaging Machine</button>
+    <button class="dicon" data-open="win-how"><span class="glyph"><svg class="icon" aria-hidden="true"><use href="#ic-how"/></svg></span>Como funciona</button>
+    <button class="dicon" data-open="win-profiles"><span class="glyph"><svg class="icon" aria-hidden="true"><use href="#ic-profiles"/></svg></span>Perfis</button>
+    <button class="dicon" data-open="win-readme"><span class="glyph"><svg class="icon" aria-hidden="true"><use href="#ic-readme"/></svg></span>LEIA-ME.txt</button>
+    <button class="dicon" id="icon-trash"><span class="glyph"><svg class="icon" aria-hidden="true"><use href="#ic-trash"/></svg></span>Lixeira</button>
+  </nav>
+
+  <!-- ===== JANELA PRINCIPAL ===== -->
+  <section class="window" id="win-main" aria-label="Imaging Machine wizard">
+    <div class="titlebar" data-drag>
+      <span class="ticon"><svg class="icon" aria-hidden="true"><use href="#ic-canela"/></svg></span>
+      <span class="ttitle">Imaging Machine wizard</span>
+      <span class="caption">
+        <button data-act="min" aria-label="Minimizar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 9.6h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <button data-act="max" aria-label="Maximizar"><span class="ic-max"><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2.2" y="2.2" width="7.6" height="7.6" fill="none" stroke="#fff" stroke-width="1.9"/></svg></span><span class="ic-restore"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.6 4.6V2.2h5.2v5.2H7.4" fill="none" stroke="#fff" stroke-width="1.7"/><rect x="2.2" y="4.6" width="5.2" height="5.2" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span></button>
+        <button data-act="close" aria-label="Fechar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 2.6l6.8 6.8M9.4 2.6l-6.8 6.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </span>
+    </div>
+    <div class="winbody">
+      <div class="hero">
+        <h1 class="chrome-word">Imaging<br>Machine</h1>
+        <p class="sub">Neste criador e perpetuador de memória em nomes, deixo as imagens com a autoria de quem as tirou: da forma como ela se apresenta à forma interna como ela se forma. Cada pequeno instante, uma lembrança externa contra o esquecimento.</p>
+      </div>
+      <div class="dl-zone">
+        <a class="btn-download" data-dl download="IMG_1.1.7.apk" href="https://stannzito.github.io/terminal-pack/IMG_1.1.7.apk"><svg class="icon" aria-hidden="true"><use href="#ic-download"/></svg> <span class="dl-label">Baixar aplicativo</span></a>
+        <p class="dl-ver"><span class="ver" data-ver-badge>versão 1.1.7</span></p>
+        <p class="dl-note">Aplicação exclusiva para dispositivos Android 13 e superiores. Ainda...</p>
+      </div>
+      <div class="features">
+        <div class="feat">
+          <span class="fic"><svg class="icon" aria-hidden="true"><use href="#ic-batch"/></svg></span>
+          <div><h3>Assinatura em lote</h3><p>Selecione o rolo inteiro de uma só vez e assine tudo praticamente ao mesmo tempo.</p></div>
+        </div>
+        <div class="feat">
+          <span class="fic"><svg class="icon" aria-hidden="true"><use href="#ic-drop"/></svg></span>
+          <div><h3>Marca d'água única</h3><p>Cada perfil utiliza, carimba e nomeia as fotos do seu jeito, sem trabalho extra.</p></div>
+        </div>
+        <div class="feat">
+          <span class="fic"><svg class="icon" aria-hidden="true"><use href="#ic-shield"/></svg></span>
+          <div><h3>Integridade total</h3><p>Nenhuma fotografia se perde no processo, a cópia original segue intacta, intocável.</p></div>
+        </div>
+        <div class="feat">
+          <span class="fic"><svg class="icon" aria-hidden="true"><use href="#ic-terminal"/></svg></span>
+          <div><h3>Estética de terminal japonês</h3><p>Cada elemento foi cuidadosamente pensado nos terminais japoneses dos anos 90, visando praticidade e rapidez no processamento das fotografias.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JANELA COMO FUNCIONA ===== -->
+  <section class="window hidden-win" id="win-how" aria-label="Como funciona">
+    <div class="titlebar" data-drag>
+      <span class="ticon"><svg class="icon" aria-hidden="true"><use href="#ic-how"/></svg></span>
+      <span class="ttitle">Como funciona</span>
+      <span class="caption">
+        <button data-act="min" aria-label="Minimizar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 9.6h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <button data-act="max" aria-label="Maximizar"><span class="ic-max"><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2.2" y="2.2" width="7.6" height="7.6" fill="none" stroke="#fff" stroke-width="1.9"/></svg></span><span class="ic-restore"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.6 4.6V2.2h5.2v5.2H7.4" fill="none" stroke="#fff" stroke-width="1.7"/><rect x="2.2" y="4.6" width="5.2" height="5.2" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span></button>
+        <button data-act="close" aria-label="Fechar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 2.6l6.8 6.8M9.4 2.6l-6.8 6.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </span>
+    </div>
+    <div class="winbody">
+      <div class="how">
+        <h2>Como funciona</h2>
+        <p class="how-highlight">Três Cores, Uma imagem.</p>
+        <p class="how-intro">Da seleção de imagens, escolha da instância assinante, o momento como foi vivido.</p>
+        <div class="steps">
+          <article class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Escolha o perfil</h3>
+            <p>Escolha dentre os perfis Sienna, Lazuli ou Customizado: cada um carrega sua própria filosofia de captura.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Selecione o rolo</h3>
+            <p>As fotografias entram em lotes, cada lote é separado e é analisado uma imagem por vez.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Assine</h3>
+            <p>Nascem as fotografias com marca d'água, assinatura e um código único contra cópias fora da aplicação.</p>
+          </article>
+        </div>
+        <p class="how-foot">Bem-vindo ao período azul.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JANELA DE PERFIS ===== -->
+  <section class="window hidden-win" id="win-profiles" aria-label="Perfis">
+    <div class="titlebar" data-drag>
+      <span class="ticon"><svg class="icon" aria-hidden="true"><use href="#ic-profiles"/></svg></span>
+      <span class="ttitle">Perfis de assinatura</span>
+      <span class="caption">
+        <button data-act="min" aria-label="Minimizar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 9.6h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <button data-act="max" aria-label="Maximizar"><span class="ic-max"><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2.2" y="2.2" width="7.6" height="7.6" fill="none" stroke="#fff" stroke-width="1.9"/></svg></span><span class="ic-restore"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.6 4.6V2.2h5.2v5.2H7.4" fill="none" stroke="#fff" stroke-width="1.7"/><rect x="2.2" y="4.6" width="5.2" height="5.2" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span></button>
+        <button data-act="close" aria-label="Fechar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 2.6l6.8 6.8M9.4 2.6l-6.8 6.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </span>
+    </div>
+    <div class="winbody">
+      <div class="profiles">
+        <article class="profile p-sienna">
+          <span class="pcode">PERFIL · OCRE</span>
+          <h3>LUMIX<br>SIENNA</h3>
+          <p>Tom de pêssego e luz quente. A assinatura de quem fotografa para fora: presença, calor, o mundo acontecendo.</p>
+        </article>
+        <article class="profile p-lazuli">
+          <span class="pcode">PERFIL · AZUL</span>
+          <h3>MEMENTO<br>LAZULI</h3>
+          <p>Azul profundo, de sombra e memória. A assinatura de quem guarda: o que ficou, o que não se quer perder.</p>
+        </article>
+        <article class="profile p-custom">
+          <span class="pcode">PERFIL · LIVRE</span>
+          <h3>CUSTOM</h3>
+          <p>O molde em branco: nome, cor, marca e padrão de arquivo definidos por você, do zero.</p>
+        </article>
+      </div>
+      <p class="profiles-note">Trocar de perfil, além de trocar a cor do terminal, usa marca d'água, EXIF e nome dos ficheiros. Nunca modificando o arquivo original.</p>
+    </div>
+  </section>
+
+  <!-- ===== JANELA LEIA-ME ===== -->
+  <section class="window hidden-win" id="win-readme" aria-label="Instruções de instalação">
+    <div class="titlebar" data-drag>
+      <span class="ticon"><svg class="icon" aria-hidden="true"><use href="#ic-readme"/></svg></span>
+      <span class="ttitle">LEIA-ME.txt — Bloco de Notas</span>
+      <span class="caption">
+        <button data-act="min" aria-label="Minimizar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 9.6h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <button data-act="max" aria-label="Maximizar"><span class="ic-max"><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2.2" y="2.2" width="7.6" height="7.6" fill="none" stroke="#fff" stroke-width="1.9"/></svg></span><span class="ic-restore"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.6 4.6V2.2h5.2v5.2H7.4" fill="none" stroke="#fff" stroke-width="1.7"/><rect x="2.2" y="4.6" width="5.2" height="5.2" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span></button>
+        <button data-act="close" aria-label="Fechar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 2.6l6.8 6.8M9.4 2.6l-6.8 6.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </span>
+    </div>
+    <div class="winbody">
+      <div class="readme">
+        <h3>Como instalar</h3>
+        <p>Três passos e o sistema é seu:</p>
+        <ol>
+          <li><strong>Baixe o APK</strong> — toque em <a class="inline-dl" data-dl download="IMG_1.1.7.apk" href="https://stannzito.github.io/terminal-pack/IMG_1.1.7.apk"><span class="dl-label">Baixar aplicativo</span></a> e aguarde o download terminar.</li>
+          <li><strong>Permita a instalação</strong> — ao abrir o arquivo, o Android pode pedir autorização para instalar de fora da loja. Toque em permitir; é uma vez só.</li>
+          <li><strong>Abra e assine</strong> — escolha um perfil na tela MAIN, selecione as fotos e mande assinar o lote.</li>
+        </ol>
+        <div class="warn"><strong>Atualizações:</strong> quando sair uma versão nova, o próprio aplicativo avisa com uma notificação. É só tocar e atualizar por cima — perfis e histórico ficam intactos.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===== MENU INICIAR ===== -->
+<div class="startmenu" id="startmenu" role="menu" aria-label="Menu iniciar">
+  <div class="sm-body">
+    <div class="sm-head">
+      <span class="avatar"><svg class="icon" aria-hidden="true"><use href="#ic-canela"/></svg></span>
+      <span><b>Imaging Machine</b><span data-ver-menu>versão 1.1.7 · Android</span></span>
+    </div>
+    <a class="sm-item" data-dl download="IMG_1.1.7.apk" href="https://stannzito.github.io/terminal-pack/IMG_1.1.7.apk"><span class="sic"><svg class="icon" aria-hidden="true"><use href="#ic-download"/></svg></span><span class="dl-label">Baixar aplicativo</span></a>
+    <button class="sm-item" data-open="win-main"><span class="sic"><svg class="icon" aria-hidden="true"><use href="#ic-canela"/></svg></span>Apresentação</button>
+    <button class="sm-item" data-open="win-how"><span class="sic"><svg class="icon" aria-hidden="true"><use href="#ic-how"/></svg></span>Como funciona</button>
+    <button class="sm-item" data-open="win-profiles"><span class="sic"><svg class="icon" aria-hidden="true"><use href="#ic-profiles"/></svg></span>Perfis</button>
+    <button class="sm-item" data-open="win-readme"><span class="sic"><svg class="icon" aria-hidden="true"><use href="#ic-readme"/></svg></span>Como instalar</button>
+    <div class="sm-foot">
+      <button class="power" id="btn-power"><svg class="icon" aria-hidden="true"><use href="#ic-power"/></svg>Desligar</button>
+      <button id="btn-close-menu">Fechar menu</button>
+    </div>
+  </div>
+</div>
+
+<div class="balloon" id="balloon" role="status">
+  <span class="balloon-icon" aria-hidden="true"><svg class="icon"><use href="#ic-shield"/></svg></span>
+  <div class="balloon-body">
+    <b id="balloon-title">Aviso do sistema</b>
+    <span id="balloon-text"></span>
+  </div>
+  <button class="balloon-close" id="balloon-ok" aria-label="Fechar notificação"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 2.4l7.2 7.2M9.6 2.4l-7.2 7.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+</div>
+
+<!-- ===== BARRA DE TAREFAS ===== -->
+<footer class="taskbar">
+  <button class="orb" id="orb" aria-label="Abrir menu iniciar" aria-expanded="false">
+    <span class="panes" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <div class="taskbtns" id="taskbtns"></div>
+  <div class="clock" id="clock" title="">--:--<small></small></div>
+</footer>
+
+<script>
+(function () {
+  /* Favicon: a mesma canela do aplicativo, recortada do PNG embutido
+     (a arte ocupa só o centro do quadro 256x256) para não sumir em 16px. */
+  var src = document.querySelector('#ic-canela image');
+  var link = document.querySelector('link[rel="icon"]');
+  if (src && link) {
+    var uri = src.getAttribute('href');
+    link.href = uri;
+    var img = new Image();
+    img.onload = function () {
+      try {
+        var c = document.createElement('canvas');
+        c.width = c.height = 64;
+        c.getContext('2d').drawImage(img, 57, 60, 140, 140, 0, 0, 64, 64);
+        link.href = c.toDataURL('image/png');
+      } catch (e) { /* sem recorte, fica o PNG inteiro */ }
+    };
+    img.src = uri;
+  }
+  var zTop = 10;
+  var windows = {};
+  var taskbtns = document.getElementById('taskbtns');
+  var meta = {
+    'win-main':     { label: 'Imaging Machine', icon: '<svg class="icon" aria-hidden="true"><use href="#ic-canela"/></svg>' },
+    'win-how':      { label: 'Como funciona',   icon: '<svg class="icon" aria-hidden="true"><use href="#ic-how"/></svg>' },
+    'win-profiles': { label: 'Perfis',          icon: '<svg class="icon" aria-hidden="true"><use href="#ic-profiles"/></svg>' },
+    'win-readme':   { label: 'LEIA-ME.txt',     icon: '<svg class="icon" aria-hidden="true"><use href="#ic-readme"/></svg>' }
+  };
+
+  function isMobile() { return window.innerWidth <= 760; }
+
+  /* Barra de tarefas como no Windows 7: só o Imaging Machine fica fixo.
+     As demais janelas só têm botão enquanto abertas — minimizadas inclusive —
+     e o botão some ao fechar. Estados: 'open', 'minimized', 'closed'. */
+  var activeId = null;
+
+  function renderTaskbar() {
+    Object.keys(windows).forEach(function (k) {
+      var w = windows[k];
+      var isActive = w.state === 'open' && k === activeId;
+      w.el.classList.toggle('inactive', !isActive);
+      if (w.btn) {
+        w.btn.classList.toggle('active', isActive);
+        w.btn.classList.toggle('min', w.state === 'minimized');
+        /* só o Imaging Machine é fixo: o visual "fechado" é só dele */
+        w.btn.classList.toggle('closed', k === 'win-main' && w.state === 'closed');
+        w.btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      }
+    });
+  }
+
+  function focusWin(id) {
+    if (windows[id].state !== 'open') return;
+    activeId = id;
+    windows[id].el.style.zIndex = ++zTop;
+    renderTaskbar();
+  }
+
+  /* ao minimizar/fechar a janela ativa, o foco passa à aberta mais recente */
+  function focusFallback() {
+    var open = Object.keys(windows).filter(function (k) { return windows[k].state === 'open'; });
+    open.sort(function (a, b) {
+      return (parseInt(windows[b].el.style.zIndex, 10) || 0) - (parseInt(windows[a].el.style.zIndex, 10) || 0);
+    });
+    activeId = open.length ? open[0] : null;
+    renderTaskbar();
+  }
+
+  function ensureTaskBtn(id) {
+    var w = windows[id];
+    if (w.btn) return;
+    var b = document.createElement('button');
+    b.className = 'taskbtn enter';
+    b.innerHTML = '<span class="tdot">' + meta[id].icon + '</span><span class="tlabel">' + meta[id].label + '</span>';
+    b.setAttribute('aria-label', meta[id].label);
+    b.addEventListener('click', function () {
+      if (w.state !== 'open') { openWin(id); }
+      else if (activeId !== id) { focusWin(id); }
+      else { minimizeWin(id); }
+    });
+    taskbtns.appendChild(b);
+    w.btn = b;
+  }
+
+  /* Zoom fade de vidro do Aero: a janela nasce um pouco menor e transparente
+     e cresce pousando macio; ao fechar/minimizar encolhe desvanecendo, sem
+     sugar para a barra e sem corte abrupto. Restaurar usa o mesmo zoom. */
+  function reducedMotion() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  function animateWin(id, opening, done) {
+    var w = windows[id];
+    var el = w.el;
+    if (reducedMotion() || !el.animate) {
+      if (w.anim) { w.anim.cancel(); w.anim = null; }
+      el.style.willChange = '';
+      if (done) done();
+      return;
+    }
+    /* interrompendo uma animação no meio: parte de onde a janela está,
+       sem salto, e o término da animação antiga não esconde nada */
+    var interrupting = !!(w.anim && w.anim.playState === 'running');
+    var fromOpacity = null, fromTransform = null;
+    if (interrupting) {
+      var cs = getComputedStyle(el);
+      fromOpacity = cs.opacity;
+      fromTransform = cs.transform === 'none' ? 'scale(1)' : cs.transform;
+    }
+    if (w.anim) { w.anim.cancel(); w.anim = null; }
+    /* transform natural da janela (centrada, arrastada, maximizada, celular),
+       para o zoom compor com ele em vez de substituí-lo */
+    var base = getComputedStyle(el).transform;
+    var baseT = '';
+    if (base && base !== 'none') {
+      var parts = base.match(/matrix\(([^)]+)\)/);
+      if (parts) {
+        var v = parts[1].split(',');
+        baseT = 'translate(' + v[4].trim() + 'px, ' + v[5].trim() + 'px) ';
+      }
+    }
+    var from, to;
+    if (opening) {
+      from = { opacity: 0, transform: baseT + 'scale(0.94) translateY(8px)' };
+      to = { opacity: 1, transform: baseT + 'scale(1) translateY(0px)' };
+    } else {
+      from = { opacity: 1, transform: baseT + 'scale(1) translateY(0px)' };
+      to = { opacity: 0, transform: baseT + 'scale(0.95) translateY(5px)' };
+    }
+    if (interrupting) {
+      from = { opacity: fromOpacity, transform: fromTransform };
+    }
+    var token = (w.animToken = (w.animToken || 0) + 1);
+    el.style.willChange = 'transform, opacity';
+    var anim = el.animate([from, to], opening
+      ? { duration: 320, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'backwards' }
+      : { duration: 220, easing: 'cubic-bezier(0.45, 0.05, 0.35, 1)', fill: 'forwards' });
+    w.anim = anim;
+    anim.onfinish = function () {
+      if (w.animToken !== token) return;
+      w.anim = null;
+      if (done) done();
+      anim.cancel();
+      el.style.willChange = '';
+    };
+  }
+
+  function openWin(id) {
+    var w = windows[id];
+    var wasOpen = w.state === 'open';
+    w.state = 'open';
+    w.el.classList.remove('hidden-win');
+    ensureTaskBtn(id);
+    focusWin(id);
+    if (!wasOpen) animateWin(id, true);
+    /* no celular a janela já nasce centrada no espaço livre, sem rolagem */
+  }
+
+  function minimizeWin(id) {
+    var w = windows[id];
+    if (w.state !== 'open') return;
+    w.state = 'minimized';
+    if (activeId === id) { focusFallback(); } else { renderTaskbar(); }
+    animateWin(id, false, function () {
+      if (w.state === 'minimized') w.el.classList.add('hidden-win');
+    });
+  }
+
+  function closeWin(id) {
+    var w = windows[id];
+    if (w.state === 'closed') return;
+    w.state = 'closed';
+    if (activeId === id) { focusFallback(); } else { renderTaskbar(); }
+    animateWin(id, false, function () {
+      if (w.state !== 'closed') return;
+      w.el.classList.add('hidden-win');
+      if (id !== 'win-main' && w.btn) { w.btn.remove(); w.btn = null; }
+      if (id === 'win-main') {
+        showBalloon('A janela fechou, a memória não', 'O Imaging Machine continua aqui: registre suas lembranças clicando no ícone Imaging Machine!');
+      }
+    });
+  }
+
+  Object.keys(meta).forEach(function (id) {
+    var el = document.getElementById(id);
+    windows[id] = { el: el, btn: null, state: id === 'win-main' ? 'open' : 'closed' };
+    el.addEventListener('pointerdown', function () { focusWin(id); });
+    el.querySelectorAll('.caption button').forEach(function (btn) {
+      btn.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        if (windows[id].state !== 'open') return;
+        var act = btn.getAttribute('data-act');
+        if (act === 'min') {
+          minimizeWin(id);
+        } else if (act === 'close') {
+          closeWin(id);
+        } else if (act === 'max') {
+          if (windows[id].anim) { windows[id].anim.cancel(); windows[id].anim = null; windows[id].animToken++; el.style.willChange = ''; }
+          el.classList.toggle('maximized');
+          var isMax = el.classList.contains('maximized');
+          btn.setAttribute('aria-label', isMax ? 'Restaurar' : 'Maximizar');
+        }
+      });
+    });
+  });
+
+  document.querySelectorAll('[data-open]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      openWin(el.getAttribute('data-open'));
+      closeMenu();
+    });
+  });
+
+  /* arrastar janelas (desktop) */
+  document.querySelectorAll('[data-drag]').forEach(function (bar) {
+    bar.addEventListener('pointerdown', function (ev) {
+      if (isMobile() || ev.target.closest('.caption')) return;
+      var win = bar.closest('.window');
+      if (win.classList.contains('maximized')) return;
+      if (windows[win.id] && windows[win.id].state !== 'open') return;
+      if (windows[win.id] && windows[win.id].anim) {
+        windows[win.id].anim.cancel(); windows[win.id].anim = null;
+        windows[win.id].animToken++; win.style.willChange = '';
+      }
+      var rect = win.getBoundingClientRect();
+      win.classList.add('dragged');
+      win.style.left = rect.left + 'px';
+      win.style.top = rect.top + 'px';
+      var dx = ev.clientX - rect.left, dy = ev.clientY - rect.top;
+      function move(e) {
+        var x = Math.min(Math.max(e.clientX - dx, -rect.width + 140), window.innerWidth - 90);
+        var y = Math.min(Math.max(e.clientY - dy, 0), window.innerHeight - 90);
+        win.style.left = x + 'px';
+        win.style.top = y + 'px';
+      }
+      function up() {
+        document.removeEventListener('pointermove', move);
+        document.removeEventListener('pointerup', up);
+      }
+      document.addEventListener('pointermove', move);
+      document.addEventListener('pointerup', up);
+    });
+  });
+
+  /* menu iniciar: sobe deslizando de baixo com fade e pousa macio
+     (ease-out longo, sem tranco no fim); fechar desce desvanecendo */
+  var menu = document.getElementById('startmenu');
+  var orb = document.getElementById('orb');
+  var menuOpen = false, menuAnim = null, menuToken = 0;
+
+  function animateMenu(opening, done) {
+    if (reducedMotion() || !menu.animate) {
+      if (menuAnim) { menuAnim.cancel(); menuAnim = null; }
+      menu.style.willChange = '';
+      if (done) done();
+      return;
+    }
+    var interrupting = !!(menuAnim && menuAnim.playState === 'running');
+    var from = null;
+    if (interrupting) {
+      var cs = getComputedStyle(menu);
+      from = { opacity: cs.opacity, transform: cs.transform === 'none' ? 'translateY(0px) scale(1)' : cs.transform };
+    }
+    if (menuAnim) { menuAnim.cancel(); menuAnim = null; }
+    if (!from) {
+      from = opening
+        ? { opacity: 0, transform: 'translateY(20px) scale(0.985)' }
+        : { opacity: 1, transform: 'translateY(0px) scale(1)' };
+    }
+    var to = opening
+      ? { opacity: 1, transform: 'translateY(0px) scale(1)' }
+      : { opacity: 0, transform: 'translateY(14px) scale(0.99)' };
+    var token = ++menuToken;
+    menu.style.willChange = 'transform, opacity';
+    var anim = menu.animate([from, to], opening
+      ? { duration: 420, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'backwards' }
+      : { duration: 240, easing: 'cubic-bezier(0.45, 0.05, 0.35, 1)', fill: 'forwards' });
+    menuAnim = anim;
+    anim.onfinish = function () {
+      if (menuToken !== token) return;
+      menuAnim = null;
+      if (done) done();
+      anim.cancel();
+      menu.style.willChange = '';
+    };
+  }
+
+  function openMenu() {
+    if (menuOpen) return;
+    menuOpen = true;
+    menu.classList.add('open');
+    menu.style.pointerEvents = '';
+    menu.inert = false;
+    orb.setAttribute('aria-expanded', 'true');
+    animateMenu(true);
+  }
+
+  function closeMenu() {
+    if (!menuOpen) return;
+    menuOpen = false;
+    orb.setAttribute('aria-expanded', 'false');
+    menu.style.pointerEvents = 'none';
+    menu.inert = true;
+    animateMenu(false, function () {
+      if (!menuOpen) {
+        menu.classList.remove('open');
+        menu.style.pointerEvents = '';
+      }
+    });
+  }
+
+  orb.addEventListener('click', function (ev) {
+    ev.stopPropagation();
+    if (menuOpen) { closeMenu(); } else { openMenu(); }
+  });
+  document.addEventListener('click', function (ev) {
+    if (menuOpen && !menu.contains(ev.target)) closeMenu();
+  });
+  document.getElementById('btn-close-menu').addEventListener('click', closeMenu);
+  document.getElementById('btn-power').addEventListener('click', function () {
+    closeMenu();
+    showBalloon('Desligar? Ainda não.', 'Primeiro baixe o Imaging Machine! Depois conversamos sobre desligar qualquer coisa... rs');
+  });
+  document.getElementById('icon-trash').addEventListener('click', function () {
+    showBalloon('Lixeira vazia.', 'Nada foi jogado fora por aqui. As fotos originais, aliás, o aplicativo também nunca apaga.');
+  });
+
+  /* balão de aviso */
+  var balloon = document.getElementById('balloon');
+  function showBalloon(title, text) {
+    document.getElementById('balloon-title').textContent = title;
+    document.getElementById('balloon-text').textContent = text;
+    balloon.classList.add('show');
+  }
+  document.getElementById('balloon-ok').addEventListener('click', function () {
+    balloon.classList.remove('show');
+  });
+
+  /* relógio */
+  var clock = document.getElementById('clock');
+  function tick() {
+    var now = new Date();
+    var hh = String(now.getHours()).padStart(2, '0');
+    var mm = String(now.getMinutes()).padStart(2, '0');
+    var date = now.toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit', month: 'short' });
+    clock.innerHTML = hh + ':' + mm + '<small>' + date + '</small>';
+    clock.title = now.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  tick();
+  setInterval(tick, 15000);
+
+  /* ===== download sempre na última versão =====
+     O site mora em https://stannzito.github.io/terminal-pack/site/ e a
+     cópia do APK em https://stannzito.github.io/terminal-pack/IMG_<versão>.apk.
+     Ao abrir, busca o manifesto (sem cache) para ler a versão atual e
+     aponta selo e links para ela. Se a busca falhar, fica a versão 1.1.7
+     já presente no HTML.
+     O download busca preferencialmente a cópia no Pages, via fetch como
+     blob, com progresso na própria página e nome "IMG_<versão>.apk"
+     (ex.: IMG_1.1.7.apk); se esse fetch falhar, cai para a URL apk.file
+     do manifesto — primeiro também via blob e, se o host barrar a leitura
+     (ex.: sem CORS), pelo link direto. */
+  var MANIFEST_URL = 'https://stannzito.github.io/terminal-pack/manifest.json';
+  var apkVersion = '1.1.7';
+  /* URL apk.file do manifesto: reserva, se a cópia no Pages falhar */
+  var apkFallbackUrl = 'https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.7.apk';
+  var dlLinks = Array.prototype.slice.call(document.querySelectorAll('[data-dl]'));
+  var downloading = false;
+
+  function apkFileName() { return 'IMG_' + apkVersion + '.apk'; }
+
+  function apkPagesUrl() {
+    return 'https://stannzito.github.io/terminal-pack/IMG_' +
+      encodeURIComponent(apkVersion) + '.apk';
+  }
+
+  function applyVersion(version, fallbackUrl) {
+    apkVersion = version;
+    apkFallbackUrl = fallbackUrl;
+    var badge = document.querySelector('[data-ver-badge]');
+    if (badge) badge.textContent = 'versão ' + version;
+    var menuVer = document.querySelector('[data-ver-menu]');
+    if (menuVer) menuVer.textContent = 'versão ' + version + ' · Android';
+    dlLinks.forEach(function (a) { a.href = apkPagesUrl(); a.download = apkFileName(); });
+  }
+
+  if (window.fetch) {
+    fetch(MANIFEST_URL, { cache: 'no-store' })
+      .then(function (res) {
+        if (!res.ok) throw new Error('manifesto HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var apk = (data && data.apk) || {};
+        var version = String(apk.versionName || apk.version || '').trim();
+        if (!/^[0-9A-Za-z][0-9A-Za-z.\-+]*$/.test(version)) return;
+        var url = String(apk.file || apk.url || apk.downloadUrl || '').trim();
+        if (!/^https:\/\//.test(url)) {
+          url = 'https://github.com/stannzito/terminal-pack/releases/download/Update/app-' +
+            encodeURIComponent(version) + '.apk';
+        }
+        applyVersion(version, url);
+      })
+      .catch(function () { /* sem manifesto: mantém a 1.1.7 do HTML */ });
+  }
+
+  function setDlProgress(text) {
+    dlLinks.forEach(function (a) {
+      var label = a.querySelector('.dl-label');
+      if (label) {
+        if (!label.getAttribute('data-original')) {
+          label.setAttribute('data-original', label.textContent);
+        }
+        label.textContent = text || label.getAttribute('data-original');
+      }
+      if (text) {
+        a.setAttribute('aria-disabled', 'true');
+        a.classList.add('downloading');
+      } else {
+        a.removeAttribute('aria-disabled');
+        a.classList.remove('downloading');
+      }
+    });
+  }
+
+  function saveBlob(blob) {
+    var objectUrl = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = objectUrl;
+    a.download = apkFileName();
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(objectUrl); }, 60000);
+  }
+
+  function directDownload(url) {
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = apkFileName();
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
+  function fetchApkBlob(url) {
+    return fetch(url)
+      .then(function (res) {
+        if (!res.ok) throw new Error('APK HTTP ' + res.status);
+        if (!res.body || !res.body.getReader) {
+          setDlProgress('Baixando…');
+          return res.blob();
+        }
+        var total = parseInt(res.headers.get('Content-Length') || '0', 10);
+        var reader = res.body.getReader();
+        var chunks = [];
+        var received = 0;
+        function pump() {
+          return reader.read().then(function (step) {
+            if (step.done) {
+              return new Blob(chunks, { type: 'application/vnd.android.package-archive' });
+            }
+            chunks.push(step.value);
+            received += step.value.length;
+            if (total > 0) {
+              var pct = Math.min(100, Math.round(received * 100 / total));
+              setDlProgress('Baixando… ' + pct + '%');
+            } else {
+              setDlProgress('Baixando… ' + (received / 1048576).toFixed(1).replace('.', ',') + ' MB');
+            }
+            return pump();
+          });
+        }
+        return pump();
+      })
+      .then(function (blob) {
+        if (!blob || blob.size === 0) throw new Error('APK vazio');
+        return blob;
+      });
+  }
+
+  function startDownload() {
+    if (downloading) return;
+    if (!window.fetch) { directDownload(apkPagesUrl()); return; }
+    downloading = true;
+    setDlProgress('Preparando download…');
+    fetchApkBlob(apkPagesUrl())
+      .catch(function () {
+        /* cópia no Pages indisponível: tenta a URL apk.file do manifesto */
+        if (apkFallbackUrl === apkPagesUrl()) throw new Error('sem URL de reserva');
+        setDlProgress('Preparando download…');
+        return fetchApkBlob(apkFallbackUrl);
+      })
+      .then(function (blob) {
+        saveBlob(blob);
+      })
+      .catch(function () {
+        /* leitura barrada (CORS, rede, HTTP): o link direto ainda baixa */
+        directDownload(apkFallbackUrl);
+      })
+      .then(function () {
+        downloading = false;
+        setDlProgress(null);
+      });
+  }
+
+  dlLinks.forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      if (ev.defaultPrevented || ev.button !== 0 ||
+          ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      closeMenu();
+      startDownload();
+    });
+  });
+
+  ensureTaskBtn('win-main');
+  windows['win-main'].btn.classList.remove('enter');
+  focusWin('win-main');
+})();
+</script>
+</body>
+</html>
