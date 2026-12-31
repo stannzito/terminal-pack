@@ -76,7 +76,7 @@ jobs:
                   or "Imaging Machine"
               body = custom_text
               data_type = "message"
-              tag = "message"
+              tag = f"message-{__import__('time').time_ns()}"
           else:
               title = "Atualização disponível"
               body = ("Há uma atualização esperando "
