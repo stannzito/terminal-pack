@@ -10,10 +10,11 @@
     ]
   },
   "apk": {
-    "versionCode": 9,
-    "versionName": "1.1.7",
-    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.7.apk",
-    "sha256": "8fc36520801ba0df45fbb54ab3c7d56a771f443dd49901c5cf97631617d65113",
+    "versionCode": 10,
+    "versionName": "1.1.8",
+    "file": "https://github.com/stannzito/terminal-pack/releases/download/Update/app-1.1.8.apk",
+    "sha256": "030aa2c1fac30b2a2cc29f81019b78ab8cb6c431a83b42dce57d275e7b30d9d7",
+    "silent": true,
     "notes": [
       "Ajustes internos do terminal"
     ]
