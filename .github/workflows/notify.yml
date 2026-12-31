@@ -35,13 +35,19 @@ jobs:
               m = json.load(f)
           pack = (m.get("pack") or {}).get("version", "")
           apk = (m.get("apk") or {}).get("versionCode", "")
+          # Correção silenciosa: manifesto marcado silent não pinga;
+          # o aplicativo se atualiza ao abrir, sem notificação.
+          silent = bool((m.get("apk") or {}).get("silent")
+                        or (m.get("pack") or {}).get("silent"))
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"pack={pack}\n")
               out.write(f"apk={apk}\n")
-          print(f"pack={pack} apk={apk}")
+              out.write(f"silent={'true' if silent else 'false'}\n")
+          print(f"pack={pack} apk={apk} silent={silent}")
           PY
 
       - name: Enviar push FCM para o tópico
+        if: github.event_name == 'workflow_dispatch' || steps.manifest.outputs.silent != 'true'
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           PACK_VERSION: ${{ steps.manifest.outputs.pack }}
